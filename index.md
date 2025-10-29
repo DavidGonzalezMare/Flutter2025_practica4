@@ -5,7 +5,7 @@
 
 # Práctica 4. Formularios y Navegación 
 
-Para esta tarea vamos a enlazar las distintas pantallas que generamos en la práctica 2, de manera que podamos navegar entre ellas.
+Para esta tarea vamos a enlazar las distintas pantallas que generamos en la práctica 3, de manera que podamos navegar entre ellas.
 
 En esta práctica utilizaremos una clase que nos proporcionará, a través del repositorio, la información sobre las diferentes provincias y comarcas. En prácticas posteriores enlazaremos este repositorio con la información que obtuvimos a través de la API en la práctica 1.
 
@@ -62,5 +62,7 @@ Nos encontramos en `RepositoryEjemplo` los métodos que utilizábamos antes, per
 <br>
 
 <hr>
-Para la ENTREGA de la práctica recordad hacer flutter clean para que esta llegue limpia y entregad también un pequeño pdf en el que hayáis apuntado las dificultades encontradas.
+
+Para la ENTREGA de la práctica recordad hacer `flutter clean` para que esta llegue limpia y entregad también un pequeño pdf en el que expliquéis los pasos para la implementación de las distintas pantallas y las dificultades encontradas.
+
 <hr>
